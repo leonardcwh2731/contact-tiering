@@ -47,7 +47,8 @@ class Contact:
     last_touch_company: str = ""
     last_interaction: Optional[date] = None
     # What extraction read from the threads.
-    engagement_shape: str = ""  # newsletter | cold_one_sided | vendor_serves_client | project_cc | two_way
+    # newsletter | cold_one_sided | vendor_serves_client | project_cc | two_way
+    engagement_shape: str = ""
     narrative: str = ""
     inbound_reply_count: Optional[int] = None
     has_billing: bool = False
