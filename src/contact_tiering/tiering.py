@@ -21,10 +21,10 @@ from .models import SENDABLE_STATUSES, Contact
 from .tier_e import AUTO_REASONS
 
 E_LABELS = {
-    "client_dnc": "the client said do not contact (bad contact report or digest button)",
+    "client_dnc": "the client said do not contact",
     "wrong_linkedin": "wrong LinkedIn match flagged, no replacement found",
     "current-coworker": "works at the client's own company",
-    "cold_outreach": "cold outreach: one-sided, never a real conversation",
+    "cold_outreach": "cold outreach: no real two-way history",
     "newsletter": "newsletter or mass mailing only",
     "competitor": "competitor: sells what the client sells",
     "vendor": "vendor: a supplier the client pays",

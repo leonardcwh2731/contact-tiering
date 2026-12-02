@@ -28,6 +28,9 @@ class MockTierEClassifier:
         """Return a verdict only for positive matches."""
         out: Dict[str, TierEVerdict] = {}
         for c in contacts:
+            if c.engagement_shape == "vendor_serves_client":
+                out[c.id] = TierEVerdict("vendor", "mock Claude: they serve the client")
+                continue
             text = c.narrative.lower()
             for reason, words in self.RULES:
                 if any(w in text for w in words):
