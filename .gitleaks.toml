@@ -1,0 +1,4 @@
+title = "contact-tiering gitleaks config"
+
+[extend]
+useDefault = true

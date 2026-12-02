@@ -1,0 +1,38 @@
+[
+  {
+    "client_id": "lumen",
+    "client_email": "ops@lumenreel.example.com",
+    "company_name": "Lumen Reel Studio (fictional)",
+    "strategy": "brand_side",
+    "sells": "Branded video and short films for consumer brands.",
+    "ideal_company": "Mid-market consumer brands with an in-house marketing team.",
+    "ideal_contact": "Marketing, brand and creative leaders.",
+    "staff_min": 100,
+    "staff_max": 2000,
+    "past_clients_stay_tier_a": false
+  },
+  {
+    "client_id": "northgate",
+    "client_email": "studio@northgate.example.com",
+    "company_name": "Northgate Productions (fictional)",
+    "strategy": "agency_side",
+    "sells": "Commercial production services for advertising agencies.",
+    "ideal_company": "Advertising and creative agencies.",
+    "ideal_contact": "Producers and creative directors.",
+    "staff_min": null,
+    "staff_max": null,
+    "past_clients_stay_tier_a": true
+  },
+  {
+    "client_id": "fieldnote",
+    "client_email": "hello@fieldnote.example.com",
+    "company_name": "Fieldnote Research (fictional)",
+    "strategy": "generic",
+    "sells": "Customer research for software companies.",
+    "ideal_company": "fintech and software startups",
+    "ideal_contact": "founder and product leads",
+    "staff_min": null,
+    "staff_max": null,
+    "past_clients_stay_tier_a": false
+  }
+]

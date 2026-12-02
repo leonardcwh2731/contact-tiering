@@ -1,0 +1,20 @@
+{
+  "c13": {
+    "sender": "drew.wilson@kestrel.example.com",
+    "to": "ops@lumenreel.example.com",
+    "subject": "Available for your next shoot",
+    "body": "Sharing our rates and availability, available for hire."
+  },
+  "c14": {
+    "sender": "kyle.cabrera@cedarbridge.example.com",
+    "to": "ops@lumenreel.example.com",
+    "subject": "Quote for spring campaign",
+    "body": "Could you send a quote?"
+  },
+  "c15": {
+    "sender": "someone.else@lanternstudio.example.com",
+    "to": "ops@lumenreel.example.com",
+    "subject": "Booking",
+    "body": "Booking you for the March shoot, purchase order attached."
+  }
+}
